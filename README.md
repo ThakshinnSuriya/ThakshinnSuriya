@@ -1,128 +1,87 @@
-# Hey there! 👋 I'm Thakshinn Suriya
+<!-- ====================================================== -->
+<!-- PROFILE HEADER -->
+<!-- ====================================================== -->
 
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Computer+Science+Engineering+Student;AI+%26+Machine+Learning+Enthusiast;Full+Stack+Developer;Cybersecurity+Explorer;Building+Ideas+Into+Reality" alt="Typing SVG" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:667eea,50:764ba2,100:f093fb&text=THAKSHINN%20SURIYA&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Building%20Intelligent%20Systems%20%7C%20Exploring%20Possibilities&descAlignY=58&descSize=15" />
 
-  <br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=9B8CFF&center=true&vCenter=true&width=750&lines=Computer+Science+Engineering+Student;AI+%26+Machine+Learning+Enthusiast;Full+Stack+Developer;Cybersecurity+Explorer;Turning+Ideas+Into+Intelligent+Solutions" alt="Typing SVG" />
 
-  <img src="https://komarev.com/ghpvc/?username=ThakshinnSuriya&label=Profile%20Views&color=00D9FF&style=for-the-badge" alt="Profile views"/>
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=ThakshinnSuriya&style=for-the-badge&color=764ba2&label=PROFILE+VIEWS" />
+
+<img src="https://img.shields.io/github/followers/ThakshinnSuriya?style=for-the-badge&color=667eea&label=FOLLOWERS" />
 
 </div>
 
 ---
 
-## 🚀 About Me
+## ✨ About Me
 
-I'm a Computer Science Engineering student passionate about building intelligent systems, exploring emerging technologies, and solving real-world problems through software.
+```python
+class Developer:
 
-- 🔭 Currently building AI-powered applications and full-stack systems.
-- 🧠 Exploring Artificial Intelligence, Machine Learning and Cybersecurity.
-- 💻 Interested in local LLMs, hybrid AI architectures and intelligent automation.
-- 🌱 Constantly learning and experimenting with new technologies.
-- 🎯 My goal: Build technology that creates meaningful real-world impact.
+    def __init__(self):
+        self.name = "Thakshinn Suriya"
+        self.role = "Computer Science Engineering Student"
+        self.interests = [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Cybersecurity",
+            "Full Stack Development",
+            "Intelligent Systems"
+        ]
+
+        self.current_focus = "Building practical AI systems"
+        self.mindset = "Learn. Experiment. Build. Improve."
+
+    def say_hello(self):
+        print("Welcome to my GitHub universe! 🚀")
+
+
+me = Developer()
+me.say_hello()
+```
+
+- 🔭 Building real-world applications and intelligent systems.
+- 🤖 Exploring AI, local LLMs and hybrid AI architectures.
+- 🌐 Developing full-stack applications and REST APIs.
+- 🔐 Learning ethical hacking and cybersecurity.
+- 🧠 Exploring the evolution of AI.
+- 🎯 Engineering solutions that create meaningful impact.
 
 ---
 
-## 🛠️ Tech Stack
+## 💻 Tech Stack & Tools
 
 ### Programming Languages
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,js" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,cpp,java,js&theme=dark" />
 </p>
 
-### Web Development
+### Frontend Development
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,bootstrap,django,spring,flask" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,bootstrap&theme=dark" />
 </p>
 
-### Database & Tools
+### Backend Development
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,linux" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=django,spring,flask&theme=dark" />
 </p>
 
-### AI & Machine Learning
+### Databases & Tools
 
-- Artificial Intelligence
-- Machine Learning fundamentals
-- Large Language Models (LLMs)
-- Local and Hybrid AI systems
-- Natural Language Processing
-- Intelligent Automation
+<p align="center">
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,linux&theme=dark" />
+</p>
 
----
+### AI & Emerging Technologies
 
-## 🚀 Featured Projects
-
-### 🏛️ Political Analysis Dashboard
-
-A full-stack political intelligence platform designed to collect and analyze constituency-level news and YouTube discussions.
-
-**Technologies:** Python, Django, Django REST Framework, Next.js, React, MySQL
-
-### 🤖 Phoenix – Hybrid AI Assistant
-
-An experimental personal AI assistant combining local AI models, voice interaction and cloud capabilities.
-
-**Technologies:** Python, Ollama, Speech Recognition, NLP
-
-### 🧠 YouTube Comment Intelligence
-
-An intelligent analysis system designed to classify, evaluate and extract insights from YouTube comments.
-
-**Technologies:** Python, Django, Rule-Based Analysis, NLP
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ThakshinnSuriya&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThakshinnSuriya&layout=compact&theme=tokyonight&hide_border=true" />
-
-  <br/><br/>
-
-  <img width="70%" src="https://streak-stats.demolab.com?user=ThakshinnSuriya&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🎯 Current Focus
-
-- Building practical AI-powered applications.
-- Exploring the evolution of Artificial Intelligence.
-- Learning ethical hacking and cybersecurity.
-- Improving Data Structures and Algorithms.
-- Exploring intelligent systems and automation.
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-  <a href="https://github.com/ThakshinnSuriya">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-
-  <a href="https://linkedin.com/in/thakshinn-suriya-291640326/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-
-</div>
-
----
-
-<div align="center">
-
-  ### 💡 "Dream. Build. Experiment. Repeat."
-
-  **Thanks for visiting my profile! Let's build something extraordinary. 🚀**
-
-</div>
+<p align="center">
+<img src="https://img.shields.io/badge/Artificial_Intelligence-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for
